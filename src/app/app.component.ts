@@ -1,3 +1,5 @@
+
+
 import { Component } from '@angular/core';
 
 @Component({
@@ -6,5 +8,15 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'AngularDataCommunication';
+  // title = 'AngularDataCommunication';
+  name = "Bhavya";
+  parentfunction() {
+    return "Parent function written in appcomponent.ts"
+  }
+  BhavyaLocation="";
+  recieve(value: any) {
+    console.log("Trigger from child")
+    console.log(value)
+    this.BhavyaLocation=value;
+  }
 }
